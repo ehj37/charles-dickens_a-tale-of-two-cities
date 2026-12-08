@@ -32,30 +32,30 @@
 		<meta property="file-as" refines="#title">Tale of Two Cities, A</meta>
 		<meta property="dcterms:alternative" refines="#title">A Tale of 2 Cities</meta>
 		<dc:subject id="subject-1">Historical fiction</dc:subject>
-		<dc:subject id="subject-2">France--History--Revolution, 1789-1799--Fiction</dc:subject>
-		<dc:subject id="subject-3">London (England)--History--18th century--Fiction</dc:subject>
-		<dc:subject id="subject-4">War stories</dc:subject>
-		<dc:subject id="subject-5">Executions and executioners--Fiction</dc:subject>
-		<dc:subject id="subject-6">French--England--London--Fiction</dc:subject>
-		<dc:subject id="subject-7">Lookalikes--Fiction</dc:subject>
-		<dc:subject id="subject-8">British--France--Paris--Fiction</dc:subject>
-		<dc:subject id="subject-9">Paris (France)--History--1789-1799--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85061165</meta>
+		<dc:subject id="subject-2">France--History--Revolution, 1789-1799--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85051330</meta>
+		<dc:subject id="subject-3">London (England)--History--18th century--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008107114</meta>
+		<dc:subject id="subject-4">War stories</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85145220</meta>
+		<dc:subject id="subject-5">Executions and executioners--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008103406</meta>
+		<dc:subject id="subject-6">French--England--London--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008103606</meta>
+		<dc:subject id="subject-7">Lookalikes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008107115</meta>
+		<dc:subject id="subject-8">British--France--Paris--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
+		<dc:subject id="subject-9">Paris (France)--History--1789-1799--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2010107267</meta>
 		<meta property="schema:genre">Fiction</meta>
